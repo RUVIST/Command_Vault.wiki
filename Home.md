@@ -17,3 +17,8 @@ sudo passwd root
 루트권한 사용
 su
 
+우분투에서 ros 키네틱 안깔릴때
+http://wiki.ros.org/kinetic/Installation/Ubuntu
+
+
+
