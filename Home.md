@@ -20,5 +20,7 @@ su
 우분투에서 ros 키네틱 안깔릴때
 http://wiki.ros.org/kinetic/Installation/Ubuntu
 
+시냅틱 패키지 관리자 설치
+apt-get install synaptic
 
 
