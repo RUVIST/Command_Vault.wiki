@@ -1,6 +1,6 @@
-## Welcome to the Ubunto-order wiki!
 
-패키지 설치
+
+# 패키지 설치
 (sudo)apt-get install @@@
 
 패키지삭제
