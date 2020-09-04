@@ -1,4 +1,4 @@
-Welcome to the Ubunto-order wiki!
+## Welcome to the Ubunto-order wiki!
 
 패키지 설치
 (sudo)apt-get install @@@
